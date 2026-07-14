@@ -1,4 +1,6 @@
-# VideoCall Behavior Analysis
+# Multi-Person Real-Time Behavioral Tracking System
+
+![Main Preview](2_Multimedia/VideloCall_main.png)
 
 > Real-time behavioral analysis of video-call participants using **YOLO face detection**, **MediaPipe** landmark models, and **multi-region LBPH** face recognition — all running locally with no cloud dependency.
 
@@ -348,4 +350,12 @@ Single source of truth for all numeric thresholds and hyperparameters.
 - **Screen capture latency** - `mss` introduces 1-3 frames of additional latency compared to direct camera capture.
 - **No GPU acceleration** - ONNX Runtime is configured for CPU only. Inference is fast (~5-15 ms/face) but scales linearly with participant count.
 - **Gallery persistence** - embeddings are stored as a pickle file. Deleting `utils/face_gallery2.pkl` resets the gallery to empty.
+
+---
+
+## Demo Video
+
+[![Real-Time Video Call Behavior Analysis | YOLO + MediaPipe + LBPH Face Recognition](https://img.youtube.com/vi/Uhewsx7fz2M/maxresdefault.jpg)](https://youtu.be/Uhewsx7fz2M)
+
+▶️ [Watch on YouTube](https://youtu.be/Uhewsx7fz2M)
 
